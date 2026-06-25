@@ -1,39 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>National Dental Booking System — PRD</title>
-<style>
-  *, *::before, *::after { box-sizing: border-box; }
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; line-height: 1.7; color: #1a1a1a; background: #fff; margin: 0; padding: 0; }
-  .prd-root { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; }
-  h1 { font-size: 28px; font-weight: 500; margin: 0 0 0.25rem; }
-  h2 { font-size: 19px; font-weight: 500; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.4rem; margin: 2.5rem 0 1rem; }
-  h3 { font-size: 15px; font-weight: 500; margin: 1.5rem 0 0.5rem; }
-  p { margin: 0 0 1rem; }
-  ul { margin: 0 0 1rem; padding-left: 1.5rem; }
-  li { margin-bottom: 0.4rem; }
-  table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 14px; table-layout: fixed; }
-  th { background: #f5f5f5; text-align: left; padding: 8px 12px; font-weight: 500; border: 1px solid #e0e0e0; font-size: 13px; color: #555; }
-  td { padding: 8px 12px; border: 1px solid #e0e0e0; vertical-align: top; }
-  tr:nth-child(even) td { background: #fafafa; }
-  .prd-header { background: #E1F5EE; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; }
-  .prd-header h1 { color: #0F6E56; }
-  .prd-header .subtitle { font-size: 14px; color: #0F6E56; margin: 0 0 1.5rem; }
-  .meta-table, .meta-table td, .meta-table tr { border: none !important; background: transparent !important; }
-  .meta-table td { padding: 3px 12px 3px 0 !important; font-size: 13px; }
-  .meta-table td:first-child { color: #0F6E56; font-weight: 500; min-width: 80px; }
-  .primary-outcome { background: #E1F5EE; border-left: 3px solid #1D9E75; border-radius: 0 8px 8px 0; padding: 1rem 1.25rem; margin: 1rem 0 1.5rem; font-size: 14px; color: #0F6E56; }
-  .note-box { background: #f5f5f5; border-left: 3px solid #ccc; border-radius: 0 8px 8px 0; padding: 1rem 1.25rem; margin: 1rem 0 1.5rem; font-size: 13px; color: #666; }
-  .section-num { color: #1D9E75; font-weight: 500; margin-right: 0.4rem; }
-  .phase-badge { display: inline-block; background: #E1F5EE; color: #0F6E56; font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 20px; margin-bottom: 0.5rem; }
-  .phase-block { border: 1px solid #e0e0e0; border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
-</style>
-</head>
-<body>
-<div class="prd-root">
-
 <div class="prd-header">
   <h1>National Dental Booking System</h1>
   <p class="subtitle">Product Requirements Document — Improving Access to Public Sector Dental Care in Singapore</p>
